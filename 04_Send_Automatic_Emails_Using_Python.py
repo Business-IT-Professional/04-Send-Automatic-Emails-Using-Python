@@ -58,4 +58,19 @@ load_dotenv()
 password_ii = os.getenv("APP_PASSWORD")
 
 def automate_email():
-    recipient_name = input()
+    recipient_name = input("Enter the Recipient Name:")
+    recipient_email = input("Enter the Recipient Email:")
+
+    sender_name = input("Enter the Sender Name:")
+    sender_email = input("Enter the Sender Email")
+
+    mail = (f'''Hi! {recipient_name}, it's good to see you, I am {sender_name} hope so you are doing well and amazed to 
+            in your adventureous life that you ar eexperiencing. Hoping to meet later in life again''')
+
+
+    connect_i = smtplib.SMTP("smtp.gmail.com", 587)
+    connect_i.starttls()
+    connect_i.login(sender_email, password_ii)
+
+    connect_i.sendmail(sender_email,recipient_email, mail)
+    print("Email sent successfully!")
