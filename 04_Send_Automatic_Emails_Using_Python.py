@@ -15,7 +15,6 @@ func()
 #password authenticator, email automation, mean, mode, and median, number guessing game
 
 #Email Automation
-
 import smtplib
 import os
 from dotenv import load_dotenv
