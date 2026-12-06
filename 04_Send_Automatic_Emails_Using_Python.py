@@ -17,6 +17,10 @@ func()
 #Email Automation
 
 import smtplib
+import os
+from dotenv import load_dotenv
+load_dotenv()
+pass_word = os.getenv("APP_PASSWORD")
 
 def auto_mail ():
 
