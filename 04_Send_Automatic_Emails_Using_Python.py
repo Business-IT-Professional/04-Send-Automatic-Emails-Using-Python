@@ -1,15 +1,15 @@
-# import smtplib
+import smtplib
 
-# def func():
-#     recipient_name = input ("enter the recipient name :")
-#     recipient_address = input("Enter the recipient email :")
-#     sender ="scornabion1@gmail.com"
-#     m_s = smtplib.SMTP("smtp.gmail.com", 587)
-#     m_s.starttls()
-#     m_s.login(sender, "jxvn zriw zejr mxwf")
-#     m_s.sendmail(sender, recipient_address,"Hi! Nabeel, How are you doing?")
-#     print("Email Successfully sent")
-# func()
+def func():
+    recipient_name = input ("enter the recipient name :")
+    recipient_address = input("Enter the recipient email :")
+    sender ="scornabion1@gmail.com"
+    m_s = smtplib.SMTP("smtp.gmail.com", 587)
+    m_s.starttls()
+    m_s.login(sender, "jxvn zriw zejr mxwf")
+    m_s.sendmail(sender, recipient_address,"Hi! Nabeel, How are you doing?")
+    print("Email Successfully sent")
+func()
 
 
 #password authenticator, email automation, mean, mode, and median, number guessing game
@@ -24,6 +24,7 @@
 #fourth: load_dotenv() --> to load the value of the variable from the .env file and put in to the computer's temporary enviroment variable.
 #fifth: os.getenv() --> reaches : Reaches into your operating system's environment variables, grabs the value stored under "APP_PASSWORD",
 # and brings it into our Python code working enviroment.
+
 import smtplib
 import os
 from dotenv import load_dotenv
