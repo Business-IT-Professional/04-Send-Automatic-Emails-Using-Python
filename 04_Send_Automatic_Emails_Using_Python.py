@@ -16,6 +16,14 @@
 
 #Email Automation
 
+#1. Creating the enviromental variable in order to hide the sensitive value in a variable:-
+
+#first: pip install python-dotenv --> it is to install the packages related to the variable
+#second: from dotenv import load_dotenv --> to import the fuction from dotenv lib to load the variable from .env file
+#third: import os --> the operating system library to communicate directly with the os of the system like windows.
+#fourth: load_dotenv() --> to load the value of the variable from the .env file and put in to the computer's temporary enviroment variable.
+#fifth: os.getenv() --> reaches : Reaches into your operating system's environment variables, grabs the value stored under "APP_PASSWORD",
+# and brings it into our Python code working enviroment.
 import smtplib
 import os
 from dotenv import load_dotenv
