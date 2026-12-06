@@ -1,0 +1,12 @@
+from collections import defaultdict
+
+def grouping_ana(lt):
+    dict_var = defaultdict(lt)
+    for ori_alpha in lt:
+        var_x = "".join(sorted(ori_alpha))
+        dict_var[var_x].append(ori_alpha)
+        return dict_var.values()
+
+
+lit = ["doctor", "fish", "cold", "paper", "shop", "book"]
+print(grouping_ana(lit))
