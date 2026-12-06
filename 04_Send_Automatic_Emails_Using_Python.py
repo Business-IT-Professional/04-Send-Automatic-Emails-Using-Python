@@ -58,4 +58,4 @@ load_dotenv()
 password_ii = os.getenv("APP_PASSWORD")
 
 def automate_email():
-    recipient_name = input()
+    recipient_name = input() #
