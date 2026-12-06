@@ -50,3 +50,12 @@ auto_mail()
 
 
 #Automating the Email by using the enviromental variables as well
+import os
+from dotenv import load_dotenv
+import smtplib
+
+load_dotenv()
+password_ii = os.getenv("APP_PASSWORD")
+
+def automate_email():
+    recipient_name = input()
