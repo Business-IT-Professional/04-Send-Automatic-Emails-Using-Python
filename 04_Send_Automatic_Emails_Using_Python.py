@@ -46,3 +46,20 @@ def auto_mail ():
     co_1.sendmail(s_mail, r_mail, info)
     print("Emial successfully sent!")
 auto_mail()
+
+
+
+# Group of Anagrams
+
+from collections import defaultdict
+
+def grouping_ana(lt):
+    dict_var = defaultdict(lt)
+    for ori_alpha in lt:
+        var_x = "".join(sorted(ori_alpha))
+        dict_var[var_x].append(ori_alpha)
+        return dict_var.values()
+
+
+lt = ["doctor", "fish", "cold", "paper", "shop", "book"]
+print(grouping_ana(lt))
