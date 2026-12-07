@@ -64,8 +64,8 @@ def automate_email():
     sender_name = input("Enter the Sender Name:")
     sender_email = input("Enter the Sender Email")
 
-    mail = (f'''Hi! {recipient_name}, it's good to see you, I am {sender_name} hope so you are doing well and amazed to 
-            in your adventureous life that you ar eexperiencing. Hoping to meet later in life again''')
+    mail = (f'''Hi! {recipient_name}, it's good to see you, I am {sender_name} hope so you are doing well and amazed 
+            in your adventureous life that you are experiencing. Hoping to meet later in life again :)''')
 
 
     connect_i = smtplib.SMTP("smtp.gmail.com", 587)
